@@ -1,0 +1,14 @@
+{
+  "name": "bestbefore",
+  "version": "0.1.0",
+  "description": "Find the date each of your tests will start failing.",
+  "type": "module",
+  "bin": { "bestbefore": "bin/bestbefore.js" },
+  "files": ["bin", "src", "shims"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22" },
+  "repository": { "type": "git", "url": "git+https://github.com/abhii04/bestbefore.git" },
+  "keywords": ["testing", "time-bomb", "clock", "dates", "flaky-tests", "cli"],
+  "author": "abhii04",
+  "license": "MIT"
+}
