@@ -59,7 +59,7 @@ describe('command line', { concurrency: 4 }, () => {
   });
 
   test('says so when the suite already fails', async () => {
-    const { status, stderr } = await bestbefore('--from', '2031-02-01', '--', 'node', '--test', 'node.fixture.mjs');
+    const { status, stderr } = await bestbefore('--from', '2031-02-01', '--', 'node', '--test', '--test-reporter=spec', 'node.fixture.mjs');
     assert.equal(status, 2);
     assert.match(stderr, /already fail on[^]*2031 !== 2030/);
   });
