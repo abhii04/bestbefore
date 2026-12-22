@@ -23,10 +23,11 @@ The fixtures behind those two tests contain `expires=Sun, 18-Apr-2027 21:06:29 G
 
 ## Install
 
-Needs Node 22 or later. It has no dependencies.
+Needs Node 22 or later. It has no dependencies. It is not on npm yet, so install it from a clone and keep the folder: npm links to it.
 
 ```sh
-npm install --global github:abhii04/bestbefore
+git clone https://github.com/abhii04/bestbefore.git
+npm install --global ./bestbefore
 ```
 
 ## Use
